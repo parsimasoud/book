@@ -1,0 +1,22 @@
+export const dictionary = {
+  "door": "درب",
+  "water": "آب",
+  "book": "کتاب",
+  "house": "خانه",
+  "friend": "دوست",
+  "school": "مدرسه",
+  "food": "غذا",
+  "happy": "خوشحال",
+  "big": "بزرگ",
+  "small": "کوچک",
+  "red": "قرمز",
+  "car": "ماشین",
+  "hand": "دست",
+  "sun": "خورشید",
+  "tree": "درخت",
+  "run": "دویدن",
+  "sleep": "خوابیدن",
+  "cat": "گربه",
+  "milk": "شیر",
+  "father": "پدر"
+}

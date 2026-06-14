@@ -1,0 +1,22 @@
+export const dictionary = {
+  "comfort": "آسایش",
+  "respectable": "قابل احترام",
+  "particular": "بخصوص، ویژه",
+  "provided": "فراهم کردن",
+  "flustered": "کفری، آشفته",
+  "host": "میزبان",
+  "liquid": "مایع",
+  "ground": "زمین",
+  "worms": "کرم‌ها",
+  "search": "جستجو کردن",
+  "decide": "تصمیم گرفتن",
+  "repair": "تعمیر کردن",
+  "travel": "سفر کردن",
+  "beginning": "شروع",
+  "answer": "پاسخ",
+  "careful": "محتاط، دقیق",
+  "wonder": "تعجب کردن",
+  "danger": "خطر",
+  "simple": "ساده",
+  "finally": "در نهایت"
+}
